@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7f4">
+    <meta name="description" content="A BSAD 281 student prototype exploring hockey team and player matching with fictional demo data.">
+    <title>BenchMatch — BSAD 281 Student Prototype</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Bench Match home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M8 28.5 15.6 9h6.2l-7.5 19.5H8Z" fill="currentColor"/><path d="M20.2 28.5 27.8 9H34l-7.5 19.5h-6.3Z" fill="currentColor"/><path d="M7 32h26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </span>
+        <span>bench match<span class="brand-period">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#profiles">Create a demo profile</a>
+        <a href="#teams">Browse teams</a>
+        <a href="#players">Browse players</a>
+        <a href="#simulation">Network effects</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button button-dark header-cta" href="#teams">Explore the demo <span aria-hidden="true">↘</span></a>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span> BSAD 281 · STUDENT PROTOTYPE</div>
+          <h1>Your next shift<br>starts with a <span>better<br>matchup.</span></h1>
+          <p class="hero-description">BenchMatch is a student concept for helping rural adult hockey teams find interested players—and helping players find teams that fit. Explore fictional profiles, mock connections, and the network behind a better matchup.</p>
+          <div class="hero-actions">
+            <a class="button button-lime button-large" href="#teams">I’m looking for a team <span aria-hidden="true">↘</span></a>
+            <a class="button button-outline button-large" href="#players">I’m building a roster</a>
+          </div>
+          <div class="social-proof">
+            <div class="avatar-stack" aria-hidden="true"><span class="avatar avatar-one">F</span><span class="avatar avatar-two">I</span><span class="avatar avatar-three">C</span><span class="avatar avatar-four">!</span></div>
+            <p><strong>Fictional demo profiles only.</strong><br>No accounts. No real messages.</p>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="ice-glow"></div>
+          <div class="photo-frame">
+            <svg class="rink-illustration" viewBox="0 0 420 560" role="img" aria-label="Illustration of two hockey players meeting on the ice">
+              <defs>
+                <linearGradient id="rink-sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9c9b5"/><stop offset="1" stop-color="#e4e6d6"/></linearGradient>
+                <linearGradient id="rink-ice" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#edf0e7"/><stop offset="1" stop-color="#bacbbd"/></linearGradient>
+              </defs>
+              <rect width="420" height="560" fill="url(#rink-sky)"/>
+              <path d="M0 278 420 238V560H0Z" fill="url(#rink-ice)"/>
+              <path d="M0 300 420 260" stroke="#f8f8ef" stroke-width="24" opacity=".8"/>
+              <path d="M0 320 420 280" stroke="#c66d5e" stroke-width="3" opacity=".76"/>
+              <path d="M65 327 360 299" stroke="#4b7180" stroke-width="2" opacity=".55"/>
+              <path d="M125 319c-10 57 29 94 82 89 40-4 60-35 58-73" fill="none" stroke="#79949a" stroke-width="2" opacity=".55"/>
+              <path d="M0 395 420 355" stroke="#fff" stroke-width="2" opacity=".42"/>
+              <ellipse cx="198" cy="514" rx="145" ry="15" fill="#758a7b" opacity=".22"/>
+              <g transform="translate(78 143)">
+                <path d="m75 181 34 88 47 81-15 9-61-69-41-80Z" fill="#e1e7db"/>
+                <path d="m130 201 37 77 48 48-12 12-65-36-54-74Z" fill="#d2ddce"/>
+                <path d="m46 175 97-9 48 41-21 77-86-8-50-47Z" fill="#34594d"/>
+                <path d="m48 184 90-8 12 22-95 10Z" fill="#d7f45b"/>
+                <path d="m75 178 13-38 53-11 21 17-11 42Z" fill="#253b33"/>
+                <path d="m94 139 5-27 37-6 7 28-29 17Z" fill="#d2a27e"/>
+                <path d="m80 135-3-31 31-23 32 10 5 38-20-20-25 3Z" fill="#243b32"/>
+                <path d="m76 199-44 37-30 4 2-10 24-11 25-42Z" fill="#d5ddcf"/>
+                <path d="m157 200 30-29 13 8-17 42-26 23Z" fill="#e3e8dc"/>
+                <path d="m188 175 25-19 9 5-23 27" fill="none" stroke="#34483c" stroke-width="7" stroke-linecap="round"/>
+                <path d="m215 158 34 6-2 5-35-2" fill="none" stroke="#34483c" stroke-width="5" stroke-linecap="round"/>
+                <path d="m46 270-23 89 14 7 48-84M131 276l42 65 15-3-23-76" fill="#243b32"/>
+                <path d="m23 353-16 7-2 9 31-3 4-9M173 338l11 12 18-3-1-8-14-6" fill="#202c27"/>
+              </g>
+              <g transform="translate(215 205) scale(.71)">
+                <path d="m75 181 34 88 47 81-15 9-61-69-41-80Z" fill="#dce4d9"/>
+                <path d="m130 201 37 77 48 48-12 12-65-36-54-74Z" fill="#cbd8ce"/>
+                <path d="m46 175 97-9 48 41-21 77-86-8-50-47Z" fill="#ac624e"/>
+                <path d="m48 184 90-8 12 22-95 10Z" fill="#f3ead4"/>
+                <path d="m75 178 13-38 53-11 21 17-11 42Z" fill="#253b33"/>
+                <path d="m94 139 5-27 37-6 7 28-29 17Z" fill="#bc896d"/>
+                <path d="m80 135-3-31 31-23 32 10 5 38-20-20-25 3Z" fill="#202f2b"/>
+                <path d="m76 199-44 37-30 4 2-10 24-11 25-42Z" fill="#d1dbd0"/>
+                <path d="m157 200 30-29 13 8-17 42-26 23Z" fill="#dce4d9"/>
+                <path d="m188 175 25-19 9 5-23 27" fill="none" stroke="#34483c" stroke-width="7" stroke-linecap="round"/>
+                <path d="m215 158 34 6-2 5-35-2" fill="none" stroke="#34483c" stroke-width="5" stroke-linecap="round"/>
+                <path d="m46 270-23 89 14 7 48-84M131 276l42 65 15-3-23-76" fill="#202f2b"/>
+                <path d="m23 353-16 7-2 9 31-3 4-9M173 338l11 12 18-3-1-8-14-6" fill="#202c27"/>
+              </g>
+              <ellipse cx="224" cy="463" rx="6" ry="2.5" fill="#28342e"/>
+            </svg>
+            <div class="photo-shade"></div>
+            <div class="photo-caption"><span class="caption-icon">✳</span><span>Find your people.<br><strong>Find your game.</strong></span></div>
+          </div>
+          <div class="floating-note match-note"><span class="note-icon note-lime">✓</span><span><strong>Demo matchup</strong><small>Illustrative concept only</small></span></div>
+          <div class="floating-note location-note"><span class="pin-icon">⌖</span><span><small>FICTIONAL DEMO REGION</small><strong>North Rink District</strong></span></div>
+          <div class="hero-sticker" aria-hidden="true"><span>FIND</span><span>YOUR</span><strong>RINK</strong><span class="sticker-star">✳</span></div>
+          <div class="visual-index"><span>01</span> / 03 <i></i> RURAL ADULT HOCKEY, CONNECTED</div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Prototype highlights"><div class="ticker-track"><span>BSAD 281 STUDENT PROTOTYPE</span><b>✳</b><span>FICTIONAL PLAYERS & TEAMS</span><b>✳</b><span>MOCK INTEREST · NO MESSAGES SENT</span><b>✳</b><span>BSAD 281 STUDENT PROTOTYPE</span><b>✳</b></div></section>
+      <div class="prototype-ribbon"><strong>CLASS PROJECT · BSAD 281</strong><span>Fictional players and teams only. Mock actions stay here—no real messages are sent.</span></div>
+
+      <section class="profile-builders section-wrap" id="profiles">
+        <div class="section-heading">
+          <div><div class="eyebrow">TRY BOTH SIDES OF THE IDEA</div><h2>Make a demo profile.<br><span>Shape your next shift.</span></h2></div>
+          <p>Choose from fictional, preset details to see what a player or team profile could look like. Nothing here asks for real personal information.</p>
+        </div>
+        <div class="builder-grid">
+          <article class="builder-card player-builder">
+            <div class="builder-card-heading"><span class="builder-mark">P</span><div><span class="team-type">PLAYER DEMO</span><h3>Looking for a team?</h3></div></div>
+            <p>Build a fictional adult player card with the details that might help a rural team understand fit.</p>
+            <button class="button button-dark builder-start" type="button" data-builder-start="player">Create a demo player profile <span aria-hidden="true">↘</span></button>
+            <form class="builder-form" id="player-profile-form" data-profile-form="player" hidden>
+              <label class="form-label">Preset fictional player
+                <select name="preset" data-preset="player"><option value="versatile">Versatile skater · 24 · North Valley</option><option value="weekend">Weekend winger · 31 · Pine Lake</option><option value="returning">Returning defender · 42 · Cedar County</option></select>
+              </label>
+              <div class="form-grid">
+                <label class="form-label">General location<select name="location"><option>North Valley</option><option>Pine Lake</option><option>Cedar County</option><option>Ridge District</option><option>Any rural region</option></select></label>
+                <label class="form-label">Age / eligibility<select name="age"><option value="24">24 · adult eligible</option><option value="31">31 · adult eligible</option><option value="42">42 · adult eligible</option></select></label>
+              </div>
+              <div class="form-grid">
+                <label class="form-label">Position<select name="position"><option>Forward</option><option>Defense</option><option>Goalie</option></select></label>
+                <label class="form-label">Highest level played<select name="level">
+                  <option>Adult recreational</option><option>Adult intermediate</option><option>Adult competitive</option>
+                  <option>B or below</option><option>A</option><option>AA</option><option>AAA</option>
+                  <option>Junior B</option><option>Junior A</option><option>Major Junior</option>
+                  <option value="Major team">Major teams</option><option>Senior A</option><option>Senior AAA</option>
+                  <option value="Semi-professional">Semi-pro</option><option value="Professional">Pro</option><option>College / university</option><option>No organized experience</option>
+                </select></label>
+              </div>
+              <label class="form-label">Fictional statistics<select name="stats"><option>18 GP · 6 G · 9 A</option><option>22 GP · 2 G · 11 A</option><option>Goalie demo · 12 GP · .908 SV%</option><option>Stats not shared</option></select></label>
+              <fieldset class="day-picker">
+                <legend>Available game nights <span>Choose all that apply</span></legend>
+                <div class="day-options">
+                  <label><input type="checkbox" name="availabilityDays" value="Monday" aria-label="Monday"><span>Mon</span></label>
+                  <label><input type="checkbox" name="availabilityDays" value="Tuesday" aria-label="Tuesday"><span>Tue</span></label>
+                  <label><input type="checkbox" name="availabilityDays" value="Wednesday" aria-label="Wednesday"><span>Wed</span></label>
+                  <label><input type="checkbox" name="availabilityDays" value="Thursday" aria-label="Thursday"><span>Thu</span></label>
+                  <label><input type="checkbox" name="availabilityDays" value="Friday" aria-label="Friday"><span>Fri</span></label>
+                  <label><input type="checkbox" name="availabilityDays" value="Saturday" aria-label="Saturday"><span>Sat</span></label>
+                  <label><input type="checkbox" name="availabilityDays" value="Sunday" aria-label="Sunday"><span>Sun</span></label>
+                </div>
+              </fieldset>
+              <div class="form-grid">
+                <label class="form-label">Willing to travel<select name="travel"><option value="25">Up to 25 km</option><option value="50">Up to 50 km</option><option value="100">Up to 100 km</option></select></label>
+              </div>
+              <label class="form-label">Interest in joining a team<select name="interest"><option>Actively looking</option><option>Open to the right fit</option><option>Just exploring</option></select></label>
+              <div class="builder-form-actions"><button class="button button-lime" type="submit">Show my fictional profile <span aria-hidden="true">↗</span></button><button class="text-button builder-cancel" type="button">Cancel</button></div>
+            </form>
+            <div class="profile-result" data-profile-result="player" hidden></div>
+          </article>
+
+          <article class="builder-card team-builder">
+            <div class="builder-card-heading"><span class="builder-mark builder-mark-team">T</span><div><span class="team-type">TEAM DEMO</span><h3>Looking for players?</h3></div></div>
+            <p>Build a fictional rural adult team card and show the roster details a potential player might want to know.</p>
+            <button class="button button-dark builder-start" type="button" data-builder-start="team">Create a demo team profile <span aria-hidden="true">↘</span></button>
+            <form class="builder-form" id="team-profile-form" data-profile-form="team" hidden>
+              <label class="form-label">Preset fictional team
+                <select name="preset" data-preset="team"><option value="timber">Timberline HC · North Valley</option><option value="lake">Pine Lake Pioneers · Pine Lake</option><option value="cedar">Cedar County Frost · Cedar County</option></select>
+              </label>
+              <div class="form-grid">
+                <label class="form-label">Fictional team name<select name="name"><option>Timberline HC</option><option>Pine Lake Pioneers</option><option>Cedar County Frost</option><option>Ridge District Rovers</option></select></label>
+                <label class="form-label">General location<select name="location"><option>North Valley</option><option>Pine Lake</option><option>Cedar County</option><option>Ridge District</option></select></label>
+              </div>
+              <div class="form-grid">
+                <label class="form-label">League level<select name="level"><option>Adult recreational</option><option>Adult intermediate</option><option>Adult competitive</option><option>Senior A</option><option>Senior AAA</option><option value="Major team">Major teams</option><option value="Semi-professional">Semi-pro</option><option value="Professional">Pro</option></select></label>
+                <label class="form-label">Game night<select name="gameDay"><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select></label>
+              </div>
+              <div class="form-grid">
+                <label class="form-label">Positions needed<select name="position"><option>Forward</option><option>Defense</option><option>Goalie</option><option>Any skater</option></select></label>
+                <label class="form-label">Roster openings<select name="openings"><option value="1">1 opening</option><option value="2">2 openings</option><option value="3">3 openings</option><option value="4">4 openings</option></select></label>
+              </div>
+              <div class="form-grid">
+                <label class="form-label">Desired player experience<select name="experience">
+                  <option>Any adult level</option><option>Adult recreational</option><option>Adult intermediate</option><option>Adult competitive</option>
+                  <option>B or below</option><option>A</option><option>AA</option><option>AAA</option>
+                  <option>Junior B</option><option>Junior A</option><option>Major Junior</option>
+                  <option value="Major team">Major teams</option><option>Senior A</option><option>Senior AAA</option>
+                  <option value="Semi-professional">Semi-pro</option><option value="Professional">Pro</option><option>College / university</option>
+                </select></label>
+                <label class="form-label">Game time<select name="gameTime"><option>Early evening</option><option>Late evening</option><option>Afternoon</option></select></label>
+              </div>
+              <div class="builder-form-actions"><button class="button button-lime" type="submit">Show my fictional team <span aria-hidden="true">↗</span></button><button class="text-button builder-cancel" type="button">Cancel</button></div>
+            </form>
+            <div class="profile-result" data-profile-result="team" hidden></div>
+          </article>
+        </div>
+        <p class="prototype-inline-note">DEMO ONLY · No account is created. Profiles and mock actions live in page memory and reset when this page is refreshed.</p>
+      </section>
+
+      <section class="discovery section-wrap" id="teams">
+        <div class="section-heading">
+          <div><div class="eyebrow">PLAYER VIEW · FICTIONAL DEMO DATA</div><h2>Find your next<br><span>bench to call home.</span></h2></div>
+          <p>Filter fictional rural adult teams by region, position, league level, or their Monday–Sunday game night, then express mock interest. No real message is sent.</p>
+        </div>
+        <form class="search-bar filter-bar" id="team-search">
+          <label class="search-field"><span class="field-icon" aria-hidden="true">⌖</span><span><small>TEAM REGION</small><select id="location-search" aria-label="Filter teams by fictional region"><option value="">Any rural region</option><option>North Valley</option><option>Pine Lake</option><option>Cedar County</option><option>Ridge District</option></select></span></label>
+          <span class="search-divider"></span>
+          <label class="search-field search-position"><span class="field-icon position-icon" aria-hidden="true">◉</span><span><small>OPEN POSITION</small><select id="position-search" aria-label="Filter teams by open position"><option value="">Any position</option><option>Forward</option><option>Defense</option><option>Goalie</option></select></span></label>
+          <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">⌁</span><span><small>LEAGUE LEVEL</small><select id="team-level-search" aria-label="Filter teams by league level"><option value="">Any level</option><option>Adult recreational</option><option>Adult intermediate</option><option>Adult competitive</option><option>Senior A</option><option>Senior AAA</option><option value="Major team">Major teams</option><option value="Semi-professional">Semi-pro</option><option value="Professional">Pro</option></select></span></label>
+          <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">◷</span><span><small>GAME NIGHT</small><select id="team-schedule-search" aria-label="Filter teams by specific game night"><option value="">Any night</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select></span></label>
+          <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">↗</span><span><small>TRAVEL RANGE</small><select id="team-travel-search" aria-label="Filter teams by travel range"><option value="">Any distance</option><option value="25">Within 25 km</option><option value="50">Within 50 km</option><option value="100">Within 100 km</option></select></span></label>
+          <button class="button button-dark search-button" type="submit">Filter teams <span aria-hidden="true">↘</span></button>
+        </form>
+        <div class="listing-topline"><div><span class="listing-count" id="team-count">00</span> <span>FICTIONAL TEAMS MATCHING</span></div><button class="text-button" id="clear-team-filters" type="button">Reset filters <span aria-hidden="true">↺</span></button></div>
+        <p class="filter-context">Pick a specific Monday–Sunday game night to see which fictional teams play then. Travel fit uses your demo player profile, or North Valley as the starting point. Distances are fictional.</p>
+        <div class="team-grid" id="team-grid" aria-live="polite"></div>
+        <p class="demo-action-note" id="team-action-note" role="status" aria-live="polite">“Show interest” creates a mock status only. No real message is sent.</p>
+      </section>
+
+      <section class="player-discovery section-wrap" id="players">
+        <div class="section-heading">
+          <div><div class="eyebrow">TEAM VIEW · FICTIONAL DEMO DATA</div><h2>Build your roster<br><span>one match at a time.</span></h2></div>
+          <p>Filter fictional adult players by region, position, detailed playing history, a specific available night, or travel range, then send a mock invite.</p>
+        </div>
+        <form class="search-bar filter-bar" id="player-search">
+          <label class="search-field"><span class="field-icon" aria-hidden="true">⌖</span><span><small>PLAYER REGION</small><select id="player-location-search" aria-label="Filter players by fictional region"><option value="">Any rural region</option><option>North Valley</option><option>Pine Lake</option><option>Cedar County</option><option>Ridge District</option></select></span></label>
+          <span class="search-divider"></span>
+          <label class="search-field search-position"><span class="field-icon position-icon" aria-hidden="true">◉</span><span><small>PLAYER POSITION</small><select id="player-position-search" aria-label="Filter players by position"><option value="">Any position</option><option>Forward</option><option>Defense</option><option>Goalie</option></select></span></label>
+          <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">⌁</span><span><small>HIGHEST LEVEL PLAYED</small><select id="experience-search" aria-label="Filter players by highest level played"><option value="">Any level</option>
+            <option>Adult recreational</option><option>Adult intermediate</option><option>Adult competitive</option><option>B or below</option><option>A</option><option>AA</option><option>AAA</option><option>Junior B</option><option>Junior A</option><option>Major Junior</option><option value="Major team">Major teams</option><option>Senior A</option><option>Senior AAA</option><option value="Semi-professional">Semi-pro</option><option value="Professional">Pro</option><option>College / university</option><option>No organized experience</option>
+          </select></span></label>
+          <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">◷</span><span><small>AVAILABLE GAME NIGHT</small><select id="player-availability-search" aria-label="Filter players by specific available game night"><option value="">Any night</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select></span></label>
+          <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">✳</span><span><small>INTEREST IN JOINING</small><select id="player-interest-search" aria-label="Filter players by interest"><option value="interested">Interested players</option><option value="">Any interest status</option><option>Actively looking</option><option>Open to the right fit</option><option>Just exploring</option></select></span></label>
+          <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">↗</span><span><small>PLAYER TRAVEL RANGE</small><select id="player-travel-search" aria-label="Filter players by their travel range"><option value="">Any travel range</option><option value="25">At least 25 km</option><option value="50">At least 50 km</option><option value="100">At least 100 km</option></select></span></label>
+          <button class="button button-dark search-button" type="submit">Filter players <span aria-hidden="true">↘</span></button>
+        </form>
+        <div class="listing-topline"><div><span class="listing-count" id="player-count">00</span> <span>FICTIONAL PLAYERS MATCHING</span></div><button class="text-button" id="clear-player-filters" type="button">Reset filters <span aria-hidden="true">↺</span></button></div>
+        <p class="filter-context">Choose an exact weekday to find players available that night. Interested-player view is the default. Travel fit uses your demo team profile, or North Valley as the starting point. Distances are fictional.</p>
+        <div class="team-grid player-grid" id="player-grid" aria-live="polite"></div>
+        <p class="demo-action-note" id="player-action-note" role="status" aria-live="polite">“Send mock invite” updates this demo only. No real message is sent.</p>
+      </section>
+
+      <section class="how-section" id="how-it-works">
+        <div class="section-wrap how-inner">
+          <div class="how-intro"><div class="eyebrow eyebrow-light">A RURAL ADULT HOCKEY CONCEPT</div><h2>Two sides of<br><span>the same rink.</span></h2><p>BenchMatch explores how rural adult hockey teams could find interested players—and how players could discover teams that fit their level, travel range, and schedule.</p><a href="#simulation" class="underlined-link">Try the network simulation <span>↘</span></a></div>
+          <div class="steps">
+            <article class="step"><span class="step-number">01</span><div class="step-icon">✳</div><h3>Build a demo profile</h3><p>Use fictional presets to explore player details or a team’s open roster.</p></article>
+            <article class="step"><span class="step-number">02</span><div class="step-icon">⌖</div><h3>Find a suitable fit</h3><p>Compare rural region, position, level, availability, and travel preferences.</p></article>
+            <article class="step"><span class="step-number">03</span><div class="step-icon">↗</div><h3>Try a mock connection</h3><p>Express interest or invite a player. No message is sent.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="team-callout section-wrap" id="for-teams">
+        <div class="callout-graphic"><span class="callout-ring ring-one"></span><span class="callout-ring ring-two"></span><span class="callout-cross">✳</span><span class="callout-text">GOOD<br>TEAMMATES<br>CHANGE<br>EVERYTHING.</span><span class="callout-puck"></span></div>
+        <div class="callout-copy"><div class="eyebrow">FOR THIS CLASSROOM DEMO</div><h2>More players.<br>More teams.<br><span>More possibilities.</span></h2><p>A matching concept gets more interesting as both sides grow. Move the sliders below to explore how adding fictional participants could increase potential options.</p><ul><li><span>✓</span> Change the number of fictional players</li><li><span>✓</span> Add fictional teams to the pool</li><li><span>✓</span> Compare illustrative choice counts</li></ul><a class="button button-dark button-large" href="#simulation">Explore network effects <span aria-hidden="true">↘</span></a></div>
+      </section>
+
+      <section class="simulation-section" id="simulation">
+        <div class="section-wrap simulation-inner">
+          <div class="section-heading simulation-heading">
+            <div><div class="eyebrow eyebrow-light">INTERACTIVE CLASSROOM EXPLORATION</div><h2>More on the roster,<br><span>more ways to match.</span></h2></div>
+            <p>This fictional network-effects simulation illustrates potential choices—not actual matches, activity, or outcomes.</p>
+          </div>
+          <div class="simulation-disclaimer">FICTIONAL SIMULATION · NOT LIVE PLATFORM DATA · NO MESSAGES SENT</div>
+          <div class="simulation-grid">
+            <div class="simulation-controls">
+              <label class="range-control" for="player-volume"><span><strong>Suitable fictional players</strong><output id="player-volume-output" for="player-volume">24</output></span><input id="player-volume" type="range" min="0" max="80" value="24"><small>Illustrative players that could fit one team’s needs.</small></label>
+              <label class="range-control" for="team-volume"><span><strong>Suitable fictional teams</strong><output id="team-volume-output" for="team-volume">8</output></span><input id="team-volume" type="range" min="0" max="30" value="8"><small>Illustrative teams that could fit one player’s preferences.</small></label>
+              <button class="button button-outline simulation-reset" id="reset-simulation" type="button">Reset simulation</button>
+            </div>
+            <div class="simulation-results" aria-live="polite">
+              <div class="choice-result"><span class="result-symbol">P</span><div><small>FICTIONAL PLAYERS PER TEAM</small><strong><output id="team-options">24</output></strong><p>potential player choices for each team</p></div></div>
+              <div class="choice-result"><span class="result-symbol result-symbol-alt">T</span><div><small>FICTIONAL TEAMS PER PLAYER</small><strong><output id="player-options">8</output></strong><p>potential team choices for each player</p></div></div>
+              <div class="choice-meter"><div class="meter-label"><span>Potential pairings in this model</span><strong><output id="pairing-total">192</output></strong></div><div class="meter-track"><span id="pairing-meter"></span></div><small>Fictional suitable players × fictional suitable teams. Real fit would also depend on location, level, availability, and interest. This simulation does not guarantee matches.</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-band"><div class="closing-inner"><div><span class="eyebrow eyebrow-light">BSAD 281 · STUDENT PROTOTYPE</span><h2>Thanks for exploring<br>the concept.</h2></div><a class="button button-lime button-large" href="#teams">Back to the demo <span aria-hidden="true">↗</span></a><span class="closing-spark" aria-hidden="true">✳</span></div></section>
+    </main>
+
+    <div class="action-status-wrap"><p id="action-status" class="action-status" role="status" aria-live="polite" hidden></p></div>
+    <footer class="site-footer"><a class="brand footer-brand" href="#" aria-label="BenchMatch home"><span class="brand-mark" aria-hidden="true">✳</span><span>bench match<span class="brand-period">.</span></span></a><p>Made for the love of the game.</p><div class="prototype-notice"><strong>BSAD 281 STUDENT PROTOTYPE</strong><span>All people and teams shown are fictional. No real messages are sent. Profiles and mock actions live only in page memory and reset on refresh.</span></div><button class="button button-outline footer-reset" id="reset-demo" type="button">Clear mock actions</button></footer>
+  </body>
+</html>
