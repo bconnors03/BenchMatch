@@ -6,7 +6,11 @@ The idea for BenchMatch arose from recruiting problems amongst my own team, and 
 
 Information technology would optimize how teams at these levels search for and assess potential players. Currently, specifically my previous example of Antigonish Rural league, relies on identifying players (mainly through existing players social circles), and would have to identify interest, availability and suitability solely on word of mouth and through games. For a registered Hockey Nova Scotia league such as rural league who has historically been a relatively competitive league and has a condensed season, traditional player identification methods waste time and risks hindering league competitiveness in a league that has progressively lost its identity due to issues of player availability and team competitiveness. A team looking for players could search this pool of interested players and select based on statistic or level played history helping them reach a wider group of interested players that can help meet their roster needs. The benefit would depend on having adequate current, accurate profiles in the area. A profile would not guaruntee good team fits, but would help facilitate efficient player identification and communictaion 
 ## Network effects
+
+BenchMatch would have a two-sided network effect involving, hockey players and teams. As more interested players join in a particular area, teams may have more potential to reach more interested recruits. As more teams post openings, teams would have more opportunities to find suitable interested players based on location and level. The benefit would also depend on users relevancy to each other, location and suitable level to benefit local teams. Initial challenges would obviously be attracting both sides as teams may not join if there are few relavent players and vis-versa. Early adoption could require an approach begining with a local league such as Rural League and invite its teams and targeting local players and eligible student players. The prototype is intended to illustrate how opportunities could increase as more players and teams join.
 ## Can it Be copied?
+
+
 ## Cloud and operations
 ## Risks and ethics
 ## AI Use
