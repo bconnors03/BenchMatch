@@ -30,7 +30,7 @@ Completed the remining business case sections and used ChatGPT to discuss and tr
 Propmts
 Chat GPT: "give me a prompt to give to co pilot in visual studio code to add the features discussed and better represent and illustrate ideas explored in the case, ensuring all disclosures and mobile visibility are adequate"
 Chat GPT: "revise these sections and identify areas reuirrequiring elaboration or clarity"
-
+Visual Studio Code: "make the search filters for availible dates specific for each night of the week, allow teams to filter by that same avilibilty criterias, and include more highest levels played options to be more specifc levels, aaa, aa, a, b or below, Major teams, junior a, b, qmjhl, Pro, semi pro etc. just make them more specific where you see fit"
 Chat GPT helped me identify areas where explanations needed clarity, particularly revising network effets benefits to players and teams explanation.
 
 No major difficulties in this session other than other than formatting wrritten files which was quickly troubleshot via chat GPT.
