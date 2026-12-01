@@ -443,6 +443,14 @@ h1, h2, h3 { font-stretch: condensed; }
 .profile-result dd { margin: 3px 0 0; color: #26382c; font-size: 12px; font-weight: 600; line-height: 1.45; overflow-wrap: anywhere; }
 .profile-memory-note, .monthly-note { margin: 13px 0 0; color: #4c6251; font-size: 11px; line-height: 1.6; }
 .monthly-note { padding: 10px 11px; border-left: 3px solid #8da942; background: #edf3e6; }
+.day-picker { min-width: 0; margin: 0; padding: 11px; border: 1px solid #d5dfd3; border-radius: 4px; background: #fbfcfa; }
+.day-picker legend { padding: 0 4px; color: #35473b; font-size: 12px; font-weight: 700; }
+.day-picker legend span { margin-left: 5px; color: #657369; font-size: 10px; font-weight: 400; }
+.day-options { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 7px; }
+.day-options label { display: flex; align-items: center; gap: 5px; min-height: 34px; padding: 5px 7px; border: 1px solid #dce5d8; border-radius: 4px; color: #35473b; background: #fff; font-size: 11px; font-weight: 600; cursor: pointer; }
+.day-options input { width: 15px; height: 15px; margin: 0; accent-color: #708d37; }
+.day-options label:has(input:checked) { border-color: #9eb66a; background: #edf4e2; }
+.day-options label:focus-within { outline: 3px solid #8aaa3f; outline-offset: 2px; }
 .prototype-inline-note { margin: 19px 0 0; padding: 12px 14px; border-left: 3px solid #8da942; color: #3e5144; background: #eef4e9; font-size: 12px; font-weight: 600; line-height: 1.6; }
 .filter-context { margin: -4px 0 13px; color: #56675c; font-size: 11px; line-height: 1.55; }
 .last-confirmed { margin: 11px 0 14px; padding: 9px 10px; border-left: 3px solid #8da942; color: #435b49; background: #f0f5e9; font-size: 11px; line-height: 1.55; }
@@ -464,6 +472,9 @@ h1, h2, h3 { font-stretch: condensed; }
   .form-grid { grid-template-columns: 1fr; gap: 12px; }
   .form-label { font-size: 12px; }
   .form-label select { min-height: 45px; font-size: 14px; }
+  .day-picker { padding: 10px; }
+  .day-options { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .day-options label { justify-content: flex-start; min-height: 38px; padding-inline: 5px; font-size: 11px; }
   .builder-form-actions { display: grid; grid-template-columns: 1fr; }
   .builder-form-actions .button { width: 100%; min-height: 46px; font-size: 12px; }
   .builder-cancel { justify-self: center; }

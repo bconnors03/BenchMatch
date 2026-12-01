@@ -125,11 +125,28 @@
               </div>
               <div class="form-grid">
                 <label class="form-label">Position<select name="position"><option>Forward</option><option>Defense</option><option>Goalie</option></select></label>
-                <label class="form-label">Highest level played<select name="level"><option>Recreational</option><option>Intermediate</option><option>Competitive</option><option>Junior</option></select></label>
+                <label class="form-label">Highest level played<select name="level">
+                  <option>Adult recreational</option><option>Adult intermediate</option><option>Adult competitive</option>
+                  <option>B or below</option><option>A</option><option>AA</option><option>AAA</option>
+                  <option>Junior B</option><option>Junior A</option><option>Major Junior (QMJHL)</option>
+                  <option value="Major team">Major teams</option><option>Senior A</option><option>Senior AAA</option>
+                  <option value="Semi-professional">Semi-pro</option><option value="Professional">Pro</option><option>College / university</option><option>No organized experience</option>
+                </select></label>
               </div>
               <label class="form-label">Fictional statistics<select name="stats"><option>18 GP · 6 G · 9 A</option><option>22 GP · 2 G · 11 A</option><option>Goalie demo · 12 GP · .908 SV%</option><option>Stats not shared</option></select></label>
+              <fieldset class="day-picker">
+                <legend>Available game nights <span>Choose all that apply</span></legend>
+                <div class="day-options">
+                  <label><input type="checkbox" name="availabilityDays" value="Monday" aria-label="Monday"><span>Mon</span></label>
+                  <label><input type="checkbox" name="availabilityDays" value="Tuesday" aria-label="Tuesday"><span>Tue</span></label>
+                  <label><input type="checkbox" name="availabilityDays" value="Wednesday" aria-label="Wednesday"><span>Wed</span></label>
+                  <label><input type="checkbox" name="availabilityDays" value="Thursday" aria-label="Thursday"><span>Thu</span></label>
+                  <label><input type="checkbox" name="availabilityDays" value="Friday" aria-label="Friday"><span>Fri</span></label>
+                  <label><input type="checkbox" name="availabilityDays" value="Saturday" aria-label="Saturday"><span>Sat</span></label>
+                  <label><input type="checkbox" name="availabilityDays" value="Sunday" aria-label="Sunday"><span>Sun</span></label>
+                </div>
+              </fieldset>
               <div class="form-grid">
-                <label class="form-label">Availability<select name="availability"><option>Weeknights</option><option>Weekends</option><option>Weeknights & weekends</option><option>Flexible schedule</option></select></label>
                 <label class="form-label">Willing to travel<select name="travel"><option value="25">Up to 25 km</option><option value="50">Up to 50 km</option><option value="100">Up to 100 km</option></select></label>
               </div>
               <label class="form-label">Interest in joining a team<select name="interest"><option>Actively looking</option><option>Open to the right fit</option><option>Just exploring</option></select></label>
@@ -151,16 +168,22 @@
                 <label class="form-label">General location<select name="location"><option>North Valley</option><option>Pine Lake</option><option>Cedar County</option><option>Ridge District</option></select></label>
               </div>
               <div class="form-grid">
-                <label class="form-label">League level<select name="level"><option>Recreational</option><option>Intermediate</option><option>Competitive</option></select></label>
-                <label class="form-label">Schedule<select name="schedule"><option>Tuesday evenings</option><option>Thursday evenings</option><option>Friday evenings</option><option>Sunday afternoons</option></select></label>
+                <label class="form-label">League level<select name="level"><option>Adult recreational</option><option>Adult intermediate</option><option>Adult competitive</option><option>Senior A</option><option>Senior AAA</option><option value="Major team">Major teams</option><option value="Semi-professional">Semi-pro</option><option value="Professional">Pro</option></select></label>
+                <label class="form-label">Game night<select name="gameDay"><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select></label>
               </div>
               <div class="form-grid">
                 <label class="form-label">Positions needed<select name="position"><option>Forward</option><option>Defense</option><option>Goalie</option><option>Any skater</option></select></label>
                 <label class="form-label">Roster openings<select name="openings"><option value="1">1 opening</option><option value="2">2 openings</option><option value="3">3 openings</option><option value="4">4 openings</option></select></label>
               </div>
               <div class="form-grid">
-                <label class="form-label">Desired player experience<select name="experience"><option>Any adult level</option><option>Recreational</option><option>Intermediate</option><option>Competitive</option></select></label>
-                <label class="form-label">Preferred availability<select name="availability"><option>Weeknights</option><option>Weekends</option><option>Weeknights & weekends</option><option>Flexible schedule</option></select></label>
+                <label class="form-label">Desired player experience<select name="experience">
+                  <option>Any adult level</option><option>Adult recreational</option><option>Adult intermediate</option><option>Adult competitive</option>
+                  <option>B or below</option><option>A</option><option>AA</option><option>AAA</option>
+                  <option>Junior B</option><option>Junior A</option><option>Major Junior (QMJHL)</option>
+                  <option value="Major team">Major teams</option><option>Senior A</option><option>Senior AAA</option>
+                  <option value="Semi-professional">Semi-pro</option><option value="Professional">Pro</option><option>College / university</option>
+                </select></label>
+                <label class="form-label">Game time<select name="gameTime"><option>Early evening</option><option>Late evening</option><option>Afternoon</option></select></label>
               </div>
               <div class="builder-form-actions"><button class="button button-lime" type="submit">Show my fictional team <span aria-hidden="true">↗</span></button><button class="text-button builder-cancel" type="button">Cancel</button></div>
             </form>
@@ -173,19 +196,19 @@
       <section class="discovery section-wrap" id="teams">
         <div class="section-heading">
           <div><div class="eyebrow">PLAYER VIEW · FICTIONAL DEMO DATA</div><h2>Find your next<br><span>bench to call home.</span></h2></div>
-          <p>Filter fictional rural adult teams by region, position, league level, or schedule, then express mock interest. No real message is sent.</p>
+          <p>Filter fictional rural adult teams by region, position, league level, or their Monday–Sunday game night, then express mock interest. No real message is sent.</p>
         </div>
         <form class="search-bar filter-bar" id="team-search">
           <label class="search-field"><span class="field-icon" aria-hidden="true">⌖</span><span><small>TEAM REGION</small><select id="location-search" aria-label="Filter teams by fictional region"><option value="">Any rural region</option><option>North Valley</option><option>Pine Lake</option><option>Cedar County</option><option>Ridge District</option></select></span></label>
           <span class="search-divider"></span>
           <label class="search-field search-position"><span class="field-icon position-icon" aria-hidden="true">◉</span><span><small>OPEN POSITION</small><select id="position-search" aria-label="Filter teams by open position"><option value="">Any position</option><option>Forward</option><option>Defense</option><option>Goalie</option></select></span></label>
-          <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">⌁</span><span><small>PLAY LEVEL</small><select id="team-level-search" aria-label="Filter teams by level"><option value="">Any level</option><option>Recreational</option><option>Intermediate</option><option>Competitive</option></select></span></label>
-          <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">◷</span><span><small>SCHEDULE</small><select id="team-schedule-search" aria-label="Filter teams by schedule"><option value="">Any schedule</option><option>Weeknights</option><option>Weekends</option><option>Flexible schedule</option></select></span></label>
+          <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">⌁</span><span><small>LEAGUE LEVEL</small><select id="team-level-search" aria-label="Filter teams by league level"><option value="">Any level</option><option>Adult recreational</option><option>Adult intermediate</option><option>Adult competitive</option><option>Senior A</option><option>Senior AAA</option><option value="Major team">Major teams</option><option value="Semi-professional">Semi-pro</option><option value="Professional">Pro</option></select></span></label>
+          <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">◷</span><span><small>GAME NIGHT</small><select id="team-schedule-search" aria-label="Filter teams by specific game night"><option value="">Any night</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select></span></label>
           <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">↗</span><span><small>TRAVEL RANGE</small><select id="team-travel-search" aria-label="Filter teams by travel range"><option value="">Any distance</option><option value="25">Within 25 km</option><option value="50">Within 50 km</option><option value="100">Within 100 km</option></select></span></label>
           <button class="button button-dark search-button" type="submit">Filter teams <span aria-hidden="true">↘</span></button>
         </form>
         <div class="listing-topline"><div><span class="listing-count" id="team-count">00</span> <span>FICTIONAL TEAMS MATCHING</span></div><button class="text-button" id="clear-team-filters" type="button">Reset filters <span aria-hidden="true">↺</span></button></div>
-        <p class="filter-context">Travel fit is measured from your demo player profile; without one, the example starts in North Valley. All distances are fictional.</p>
+        <p class="filter-context">Pick a specific Monday–Sunday game night to see which fictional teams play then. Travel fit uses your demo player profile, or North Valley as the starting point. Distances are fictional.</p>
         <div class="team-grid" id="team-grid" aria-live="polite"></div>
         <p class="demo-action-note" id="team-action-note" role="status" aria-live="polite">“Show interest” creates a mock status only. No real message is sent.</p>
       </section>
@@ -193,20 +216,22 @@
       <section class="player-discovery section-wrap" id="players">
         <div class="section-heading">
           <div><div class="eyebrow">TEAM VIEW · FICTIONAL DEMO DATA</div><h2>Build your roster<br><span>one match at a time.</span></h2></div>
-          <p>Filter fictional adult players by region, position, highest level played, availability, or travel range, then send a mock invite.</p>
+          <p>Filter fictional adult players by region, position, detailed playing history, a specific available night, or travel range, then send a mock invite.</p>
         </div>
         <form class="search-bar filter-bar" id="player-search">
           <label class="search-field"><span class="field-icon" aria-hidden="true">⌖</span><span><small>PLAYER REGION</small><select id="player-location-search" aria-label="Filter players by fictional region"><option value="">Any rural region</option><option>North Valley</option><option>Pine Lake</option><option>Cedar County</option><option>Ridge District</option></select></span></label>
           <span class="search-divider"></span>
           <label class="search-field search-position"><span class="field-icon position-icon" aria-hidden="true">◉</span><span><small>PLAYER POSITION</small><select id="player-position-search" aria-label="Filter players by position"><option value="">Any position</option><option>Forward</option><option>Defense</option><option>Goalie</option></select></span></label>
-          <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">⌁</span><span><small>HIGHEST LEVEL PLAYED</small><select id="experience-search" aria-label="Filter players by highest level played"><option value="">Any level</option><option>Recreational</option><option>Intermediate</option><option>Competitive</option><option>Junior</option></select></span></label>
-          <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">◷</span><span><small>AVAILABILITY</small><select id="player-availability-search" aria-label="Filter players by availability"><option value="">Any availability</option><option>Weeknights</option><option>Weekends</option><option>Weeknights & weekends</option><option>Flexible schedule</option></select></span></label>
+          <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">⌁</span><span><small>HIGHEST LEVEL PLAYED</small><select id="experience-search" aria-label="Filter players by highest level played"><option value="">Any level</option>
+            <option>Adult recreational</option><option>Adult intermediate</option><option>Adult competitive</option><option>B or below</option><option>A</option><option>AA</option><option>AAA</option><option>Junior B</option><option>Junior A</option><option>Major Junior (QMJHL)</option><option value="Major team">Major teams</option><option>Senior A</option><option>Senior AAA</option><option value="Semi-professional">Semi-pro</option><option value="Professional">Pro</option><option>College / university</option><option>No organized experience</option>
+          </select></span></label>
+          <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">◷</span><span><small>AVAILABLE GAME NIGHT</small><select id="player-availability-search" aria-label="Filter players by specific available game night"><option value="">Any night</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select></span></label>
           <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">✳</span><span><small>INTEREST IN JOINING</small><select id="player-interest-search" aria-label="Filter players by interest"><option value="interested">Interested players</option><option value="">Any interest status</option><option>Actively looking</option><option>Open to the right fit</option><option>Just exploring</option></select></span></label>
           <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">↗</span><span><small>PLAYER TRAVEL RANGE</small><select id="player-travel-search" aria-label="Filter players by their travel range"><option value="">Any travel range</option><option value="25">At least 25 km</option><option value="50">At least 50 km</option><option value="100">At least 100 km</option></select></span></label>
           <button class="button button-dark search-button" type="submit">Filter players <span aria-hidden="true">↘</span></button>
         </form>
         <div class="listing-topline"><div><span class="listing-count" id="player-count">00</span> <span>FICTIONAL PLAYERS MATCHING</span></div><button class="text-button" id="clear-player-filters" type="button">Reset filters <span aria-hidden="true">↺</span></button></div>
-        <p class="filter-context">Interested-player view is the default. Travel fit for a demo team uses its profile location; without one, the example starts in North Valley. All distances are fictional.</p>
+        <p class="filter-context">Choose an exact weekday to find players available that night. Interested-player view is the default. Travel fit uses your demo team profile, or North Valley as the starting point. Distances are fictional.</p>
         <div class="team-grid player-grid" id="player-grid" aria-live="polite"></div>
         <p class="demo-action-note" id="player-action-note" role="status" aria-live="polite">“Send mock invite” updates this demo only. No real message is sent.</p>
       </section>
