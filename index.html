@@ -4,11 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f5f7f4">
-    <meta name="description" content="Find your next hockey team, or the player your roster is missing. Bench Match connects local hockey players and teams.">
-    <title>Bench Match — Find your place in the game</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <meta name="description" content="A BSAD 281 student prototype exploring hockey team and player matching with fictional demo data.">
+    <title>Bench Match — BSAD 281 Student Prototype</title>
     <link rel="stylesheet" href="styles.css">
     <script src="app.js" defer></script>
   </head>
@@ -21,13 +18,12 @@
         <span>bench match<span class="brand-period">.</span></span>
       </a>
       <nav class="main-nav" aria-label="Main navigation">
-        <a href="#how-it-works">How it works</a>
-        <a href="#teams">Find a team</a>
-        <a href="#for-teams">For teams</a>
+        <a href="#teams">Browse teams</a>
+        <a href="#players">Browse players</a>
+        <a href="#simulation">Network effects</a>
       </nav>
       <div class="header-actions">
-        <button class="button button-quiet" data-open-signup="player">Get started</button>
-        <button class="button button-dark header-cta" data-open-signup="player">Join the lineup <span aria-hidden="true">↗</span></button>
+        <a class="button button-dark header-cta" href="#teams">Explore the demo <span aria-hidden="true">↘</span></a>
         <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
       </div>
     </header>
@@ -35,16 +31,16 @@
     <main>
       <section class="hero">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="live-dot"></span> YOUR NEXT SHIFT STARTS HERE</div>
-          <h1>Good hockey<br>starts with <span>good<br>connections.</span></h1>
-          <p class="hero-description">The right team is out there. We make it easier for players and local hockey teams to find each other—and get back to the game.</p>
+          <div class="eyebrow"><span class="live-dot"></span> BSAD 281 · STUDENT PROTOTYPE</div>
+          <h1>Your next shift<br>starts with a <span>better<br>matchup.</span></h1>
+          <p class="hero-description">Explore a classroom concept for connecting hockey teams and players. Browse fictional profiles, try mock match actions, and see how a growing rink-side network could create more choices.</p>
           <div class="hero-actions">
-            <button class="button button-lime button-large" data-open-signup="player">I’m looking for a team <span aria-hidden="true">↗</span></button>
-            <a class="button button-outline button-large" href="#for-teams">I’m building a roster</a>
+            <a class="button button-lime button-large" href="#teams">I’m looking for a team <span aria-hidden="true">↘</span></a>
+            <a class="button button-outline button-large" href="#players">I’m building a roster</a>
           </div>
           <div class="social-proof">
-            <div class="avatar-stack" aria-hidden="true"><span class="avatar avatar-one">J</span><span class="avatar avatar-two">M</span><span class="avatar avatar-three">A</span><span class="avatar avatar-four">+</span></div>
-            <p><strong>Made for hockey people.</strong><br>Real players. Local teams. Better fit.</p>
+            <div class="avatar-stack" aria-hidden="true"><span class="avatar avatar-one">F</span><span class="avatar avatar-two">I</span><span class="avatar avatar-three">C</span><span class="avatar avatar-four">!</span></div>
+            <p><strong>Fictional demo profiles only.</strong><br>No accounts. No real messages.</p>
           </div>
         </div>
         <div class="hero-visual">
@@ -98,101 +94,92 @@
             <div class="photo-shade"></div>
             <div class="photo-caption"><span class="caption-icon">✳</span><span>Find your people.<br><strong>Find your game.</strong></span></div>
           </div>
-          <div class="floating-note match-note"><span class="note-icon note-lime">✓</span><span><strong>A better fit</strong><small>Starts with a connection</small></span></div>
-          <div class="floating-note location-note"><span class="pin-icon">⌖</span><span><small>PLAYING NEAR YOU</small><strong>Greater Toronto Area</strong></span></div>
+          <div class="floating-note match-note"><span class="note-icon note-lime">✓</span><span><strong>Demo matchup</strong><small>Illustrative concept only</small></span></div>
+          <div class="floating-note location-note"><span class="pin-icon">⌖</span><span><small>FICTIONAL DEMO REGION</small><strong>North Rink District</strong></span></div>
           <div class="hero-sticker" aria-hidden="true"><span>FIND</span><span>YOUR</span><strong>RINK</strong><span class="sticker-star">✳</span></div>
           <div class="visual-index"><span>01</span> / 03 <i></i> THE LOCAL GAME, CONNECTED</div>
         </div>
       </section>
 
-      <section class="ticker" aria-label="Bench Match values"><div class="ticker-track"><span>LESS SCROLLING, MORE SKATING</span><b>✳</b><span>YOUR NEXT TEAM IS CLOSER THAN YOU THINK</span><b>✳</b><span>BUILT FOR THE LOVE OF THE GAME</span><b>✳</b><span>LESS SCROLLING, MORE SKATING</span><b>✳</b></div></section>
+      <section class="ticker" aria-label="Prototype highlights"><div class="ticker-track"><span>BSAD 281 STUDENT PROTOTYPE</span><b>✳</b><span>FICTIONAL PLAYERS & TEAMS</span><b>✳</b><span>MOCK INTEREST · NO MESSAGES SENT</span><b>✳</b><span>BSAD 281 STUDENT PROTOTYPE</span><b>✳</b></div></section>
+      <div class="prototype-ribbon"><strong>CLASS PROJECT · BSAD 281</strong><span>Fictional players and teams only. Mock actions stay here—no real messages are sent.</span></div>
 
       <section class="discovery section-wrap" id="teams">
         <div class="section-heading">
-          <div><div class="eyebrow">THE RIGHT FIT IS OUT THERE</div><h2>Find a team that<br><span>feels like yours.</span></h2></div>
-          <p>From weeknight beer league to competitive club hockey, explore teams looking for players in your area.</p>
+          <div><div class="eyebrow">PLAYER VIEW · FICTIONAL DEMO DATA</div><h2>Find your next<br><span>bench to call home.</span></h2></div>
+          <p>Try the player-side flow. Filter fictional teams by region, position, or level, then register mock interest. The action stays in this browser.</p>
         </div>
-        <form class="search-bar" id="team-search">
-          <label class="search-field"><span class="field-icon">⌖</span><span><small>WHERE DO YOU PLAY?</small><input type="text" id="location-search" placeholder="City or postal code"></span></label>
+        <form class="search-bar filter-bar" id="team-search">
+          <label class="search-field"><span class="field-icon" aria-hidden="true">⌖</span><span><small>DEMO REGION</small><input type="search" id="location-search" placeholder="Any region" aria-label="Filter teams by fictional region"></span></label>
           <span class="search-divider"></span>
-          <label class="search-field search-position"><span class="field-icon position-icon">◉</span><span><small>YOUR POSITION</small><select id="position-search"><option value="">Any position</option><option>Forward</option><option>Defense</option><option>Goalie</option></select></span></label>
-          <button class="button button-dark search-button" type="submit">Find your team <span aria-hidden="true">↗</span></button>
+          <label class="search-field search-position"><span class="field-icon position-icon" aria-hidden="true">◉</span><span><small>OPEN POSITION</small><select id="position-search" aria-label="Filter teams by open position"><option value="">Any position</option><option>Forward</option><option>Defense</option><option>Goalie</option></select></span></label>
+          <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">⌁</span><span><small>PLAY LEVEL</small><select id="team-level-search" aria-label="Filter teams by level"><option value="">Any level</option><option>Recreational</option><option>Intermediate</option><option>Competitive</option></select></span></label>
+          <button class="button button-dark search-button" type="submit">Filter teams <span aria-hidden="true">↘</span></button>
         </form>
-        <div class="listing-topline"><div><span class="listing-count" id="listing-count">03</span> <span>TEAMS LOOKING FOR PLAYERS</span></div><button class="text-button" id="clear-search" type="button">View all teams <span aria-hidden="true">→</span></button></div>
-        <div class="team-grid" id="team-grid">
-          <article class="team-card" data-location="toronto ontario gta m4" data-positions="forward defense">
-            <div class="team-card-top"><span class="team-badge badge-blue">NW</span><span class="availability"><i></i> 3 roster spots</span><button class="save-button" aria-label="Save Northwood Wolves">♡</button></div>
-            <div class="team-details"><span class="team-type">RECREATIONAL · CO-ED</span><h3>Northwood Wolves</h3><p><span>⌖</span> North York, ON <span class="detail-dot">·</span> <span>⏱</span> Tue evenings</p></div>
-            <div class="team-tags"><span>Forward</span><span>Defense</span><span>All levels</span></div>
-            <button class="team-link" data-open-signup="player">Meet the team <span>↗</span></button>
-          </article>
-          <article class="team-card" data-location="mississauga ontario gta l5" data-positions="forward goalie">
-            <div class="team-card-top"><span class="team-badge badge-orange">IC</span><span class="availability"><i></i> 2 roster spots</span><button class="save-button" aria-label="Save Ice Cats">♡</button></div>
-            <div class="team-details"><span class="team-type">INTERMEDIATE · MEN’S</span><h3>Ice Cats HC</h3><p><span>⌖</span> Mississauga, ON <span class="detail-dot">·</span> <span>⏱</span> Thu evenings</p></div>
-            <div class="team-tags"><span>Forward</span><span>Goalie</span><span>Intermediate</span></div>
-            <button class="team-link" data-open-signup="player">Meet the team <span>↗</span></button>
-          </article>
-          <article class="team-card" data-location="etobicoke toronto ontario gta m9" data-positions="defense goalie">
-            <div class="team-card-top"><span class="team-badge badge-green">BH</span><span class="availability"><i></i> 4 roster spots</span><button class="save-button" aria-label="Save Breakaway Club">♡</button></div>
-            <div class="team-details"><span class="team-type">COMPETITIVE · WOMEN’S</span><h3>Breakaway Club</h3><p><span>⌖</span> Etobicoke, ON <span class="detail-dot">·</span> <span>⏱</span> Sun afternoons</p></div>
-            <div class="team-tags"><span>Defense</span><span>Goalie</span><span>Competitive</span></div>
-            <button class="team-link" data-open-signup="player">Meet the team <span>↗</span></button>
-          </article>
-          <div class="no-results" id="no-results" hidden>No teams match those filters yet. Try another location or browse all teams.</div>
+        <div class="listing-topline"><div><span class="listing-count" id="team-count">00</span> <span>FICTIONAL TEAMS MATCHING</span></div><button class="text-button" id="clear-team-filters" type="button">Reset filters <span aria-hidden="true">↺</span></button></div>
+        <div class="team-grid" id="team-grid" aria-live="polite"></div>
+        <p class="demo-action-note" id="team-action-note" role="status" aria-live="polite">“Show interest” creates a mock status only. No real message is sent.</p>
+      </section>
+
+      <section class="player-discovery section-wrap" id="players">
+        <div class="section-heading">
+          <div><div class="eyebrow">TEAM VIEW · FICTIONAL DEMO DATA</div><h2>Build your roster<br><span>one match at a time.</span></h2></div>
+          <p>Switch sides and explore fictional player profiles. Filter by region, position, and experience, then send a mock invite.</p>
         </div>
-        <div class="directory-cta"><p>Not seeing your kind of hockey?</p><button class="button button-outline" data-open-signup="player">Create a player profile <span>↗</span></button></div>
+        <form class="search-bar filter-bar" id="player-search">
+          <label class="search-field"><span class="field-icon" aria-hidden="true">⌖</span><span><small>DEMO REGION</small><input type="search" id="player-location-search" placeholder="Any region" aria-label="Filter players by fictional region"></span></label>
+          <span class="search-divider"></span>
+          <label class="search-field search-position"><span class="field-icon position-icon" aria-hidden="true">◉</span><span><small>PLAYER POSITION</small><select id="player-position-search" aria-label="Filter players by position"><option value="">Any position</option><option>Forward</option><option>Defense</option><option>Goalie</option></select></span></label>
+          <label class="search-field level-field"><span class="field-icon position-icon" aria-hidden="true">⌁</span><span><small>EXPERIENCE</small><select id="experience-search" aria-label="Filter players by experience"><option value="">Any experience</option><option>Recreational</option><option>Intermediate</option><option>Competitive</option></select></span></label>
+          <button class="button button-dark search-button" type="submit">Filter players <span aria-hidden="true">↘</span></button>
+        </form>
+        <div class="listing-topline"><div><span class="listing-count" id="player-count">00</span> <span>FICTIONAL PLAYERS MATCHING</span></div><button class="text-button" id="clear-player-filters" type="button">Reset filters <span aria-hidden="true">↺</span></button></div>
+        <div class="team-grid player-grid" id="player-grid" aria-live="polite"></div>
+        <p class="demo-action-note" id="player-action-note" role="status" aria-live="polite">“Send mock invite” updates this demo only. No real message is sent.</p>
       </section>
 
       <section class="how-section" id="how-it-works">
         <div class="section-wrap how-inner">
-          <div class="how-intro"><div class="eyebrow eyebrow-light">A LITTLE LESS “DO YOU KNOW A GUY?”</div><h2>More playing.<br><span>Less looking.</span></h2><p>We bring the local hockey community together, so the next connection can happen before the next puck drop.</p><a href="#teams" class="underlined-link">Explore local teams <span>↗</span></a></div>
+          <div class="how-intro"><div class="eyebrow eyebrow-light">A CLASSROOM CONCEPT, NOT A LIVE SERVICE</div><h2>Two sides of<br><span>the same rink.</span></h2><p>Bench Match explores what a two-sided hockey matching experience could look like. Every profile and interaction here is fictional.</p><a href="#simulation" class="underlined-link">Try the network simulation <span>↘</span></a></div>
           <div class="steps">
-            <article class="step"><span class="step-number">01</span><div class="step-icon">✳</div><h3>Tell us your game</h3><p>Share your position, experience, location, and what you’re looking for.</p></article>
-            <article class="step"><span class="step-number">02</span><div class="step-icon">⌖</div><h3>Find your local fit</h3><p>Discover teams nearby that match your level, schedule, and goals.</p></article>
-            <article class="step"><span class="step-number">03</span><div class="step-icon">↗</div><h3>Make the connection</h3><p>Let interested teams reach out and get the conversation started.</p></article>
+            <article class="step"><span class="step-number">01</span><div class="step-icon">✳</div><h3>Pick a side</h3><p>Browse fictional teams or fictional player profiles in the prototype.</p></article>
+            <article class="step"><span class="step-number">02</span><div class="step-icon">⌖</div><h3>Filter the lineup</h3><p>Explore demo region, position, and experience filters.</p></article>
+            <article class="step"><span class="step-number">03</span><div class="step-icon">↗</div><h3>Try a mock action</h3><p>Express interest or send an invite. Nothing is delivered outside this page.</p></article>
           </div>
         </div>
       </section>
 
       <section class="team-callout section-wrap" id="for-teams">
         <div class="callout-graphic"><span class="callout-ring ring-one"></span><span class="callout-ring ring-two"></span><span class="callout-cross">✳</span><span class="callout-text">GOOD<br>TEAMMATES<br>CHANGE<br>EVERYTHING.</span><span class="callout-puck"></span></div>
-        <div class="callout-copy"><div class="eyebrow">FOR CAPTAINS & COACHES</div><h2>Your next great<br>teammate could be<br><span>around the corner.</span></h2><p>Build your roster with local players who are actually looking to play. Post what you need, tell your team’s story, and find the right fit.</p><ul><li><span>✓</span> Share your team’s level, schedule, and open spots</li><li><span>✓</span> Connect with players looking in your area</li><li><span>✓</span> Spend less time recruiting, more time at the rink</li></ul><button class="button button-dark button-large" data-open-signup="team">List your team <span aria-hidden="true">↗</span></button></div>
+        <div class="callout-copy"><div class="eyebrow">FOR THIS CLASSROOM DEMO</div><h2>More players.<br>More teams.<br><span>More possibilities.</span></h2><p>A matching concept gets more interesting as both sides grow. Move the sliders below to explore how adding fictional participants could increase potential options.</p><ul><li><span>✓</span> Change the number of fictional players</li><li><span>✓</span> Add fictional teams to the pool</li><li><span>✓</span> Compare illustrative choice counts</li></ul><a class="button button-dark button-large" href="#simulation">Explore network effects <span aria-hidden="true">↘</span></a></div>
       </section>
 
-      <section class="closing-band"><div class="closing-inner"><div><span class="eyebrow eyebrow-light">THE NEXT GAME IS YOURS</span><h2>There’s a spot<br>with your name on it.</h2></div><button class="button button-lime button-large" data-open-signup="player">Let’s find it <span aria-hidden="true">↗</span></button><span class="closing-spark" aria-hidden="true">✳</span></div></section>
-    </main>
-
-    <footer class="site-footer"><a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">✳</span><span>bench match<span class="brand-period">.</span></span></a><p>Made for the love of the game.</p><span class="footer-note">© 2026 BENCH MATCH · PLAY LOCAL</span></footer>
-
-    <dialog class="signup-dialog" id="signup-dialog" aria-labelledby="dialog-title">
-      <button class="dialog-close" type="button" aria-label="Close dialog">×</button>
-      <div class="dialog-kicker"><span class="brand-mark">✳</span> YOUR NEXT SHIFT STARTS HERE</div>
-      <h2 id="dialog-title">Let’s get you<br><span>in the game.</span></h2>
-      <p class="dialog-description">Create your free profile and make the right local connection.</p>
-      <div class="account-tabs" role="group" aria-label="Choose account type"><button class="account-tab active" type="button" data-account-type="player">I’m a player</button><button class="account-tab" type="button" data-account-type="team">I’m a team</button></div>
-      <form id="signup-form">
-        <div class="form-grid">
-          <label class="form-label">First name<input name="firstName" autocomplete="given-name" placeholder="Jordan" required></label>
-          <label class="form-label">Last name<input name="lastName" autocomplete="family-name" placeholder="Taylor" required></label>
-        </div>
-        <label class="form-label">Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
-        <label class="form-label">Phone number <span class="optional">(for team contact)</span><input name="phone" type="tel" autocomplete="tel" placeholder="(555) 555-0123" required></label>
-        <label class="form-label">City or postal code<input name="location" autocomplete="postal-code" placeholder="Where do you play?" required></label>
-        <div class="player-fields">
-          <div class="form-grid">
-            <label class="form-label">Position<select name="position" required><option value="">Choose position</option><option>Forward</option><option>Defense</option><option>Goalie</option><option>Any position</option></select></label>
-            <label class="form-label">Experience<select name="experience" required><option value="">Choose level</option><option>Just getting started</option><option>Recreational</option><option>Intermediate</option><option>Competitive</option></select></label>
+      <section class="simulation-section" id="simulation">
+        <div class="section-wrap simulation-inner">
+          <div class="section-heading simulation-heading">
+            <div><div class="eyebrow eyebrow-light">INTERACTIVE CLASSROOM EXPLORATION</div><h2>More on the roster,<br><span>more ways to match.</span></h2></div>
+            <p>This fictional network-effects simulation illustrates potential choices—not actual matches, activity, or outcomes.</p>
+          </div>
+          <div class="simulation-disclaimer">FICTIONAL SIMULATION · NOT LIVE PLATFORM DATA · NO MESSAGES SENT</div>
+          <div class="simulation-grid">
+            <div class="simulation-controls">
+              <label class="range-control" for="player-volume"><span><strong>Fictional players</strong><output id="player-volume-output" for="player-volume">24</output></span><input id="player-volume" type="range" min="4" max="80" value="24"><small>As more players join the demo pool, teams have more profiles to consider.</small></label>
+              <label class="range-control" for="team-volume"><span><strong>Fictional teams</strong><output id="team-volume-output" for="team-volume">8</output></span><input id="team-volume" type="range" min="2" max="30" value="8"><small>As more teams enter the demo pool, players have more teams to explore.</small></label>
+              <button class="button button-outline simulation-reset" id="reset-simulation" type="button">Reset simulation</button>
+            </div>
+            <div class="simulation-results" aria-live="polite">
+              <div class="choice-result"><span class="result-symbol">P</span><div><small>FICTIONAL PLAYERS PER TEAM</small><strong><output id="team-options">24</output></strong><p>potential player choices for each team</p></div></div>
+              <div class="choice-result"><span class="result-symbol result-symbol-alt">T</span><div><small>FICTIONAL TEAMS PER PLAYER</small><strong><output id="player-options">8</output></strong><p>potential team choices for each player</p></div></div>
+              <div class="choice-meter"><div class="meter-label"><span>Potential pairings in this model</span><strong><output id="pairing-total">192</output></strong></div><div class="meter-track"><span id="pairing-meter"></span></div><small>Calculated as fictional players × fictional teams. A possible pairing is not a confirmed or recommended match.</small></div>
+            </div>
           </div>
         </div>
-        <div class="team-fields" hidden>
-          <label class="form-label">Team name<input name="teamName" placeholder="Your team name"></label>
-          <label class="form-label">Who are you looking for?<select name="lookingFor"><option value="">Choose a position</option><option>Forward</option><option>Defense</option><option>Goalie</option><option>Any position</option></select></label>
-        </div>
-        <label class="consent-row"><input type="checkbox" name="contactConsent" required><span>I agree that Bench Match can share my profile and contact details with teams or players I choose to connect with. <a href="#privacy-note">How we handle your info</a>.</span></label>
-        <button class="button button-lime form-submit" type="submit">Create my free profile <span>↗</span></button>
-        <p class="privacy-note" id="privacy-note">Your contact information is for hockey connections—not public display. Demo profiles are saved only in this browser.</p>
-        <div class="form-message" id="form-message" role="status" hidden></div>
-      </form>
-    </dialog>
+      </section>
+
+      <section class="closing-band"><div class="closing-inner"><div><span class="eyebrow eyebrow-light">BSAD 281 · STUDENT PROTOTYPE</span><h2>Thanks for exploring<br>the concept.</h2></div><a class="button button-lime button-large" href="#teams">Back to the demo <span aria-hidden="true">↗</span></a><span class="closing-spark" aria-hidden="true">✳</span></div></section>
+    </main>
+
+    <div class="action-status-wrap"><p id="action-status" class="action-status" role="status" aria-live="polite" hidden></p></div>
+    <footer class="site-footer"><a class="brand footer-brand" href="#" aria-label="Bench Match home"><span class="brand-mark" aria-hidden="true">✳</span><span>bench match<span class="brand-period">.</span></span></a><p>Made for the love of the game.</p><div class="prototype-notice"><strong>BSAD 281 STUDENT PROTOTYPE</strong><span>All players and teams shown are fictional. No real messages are sent. All activity stays in this browser.</span></div><button class="button button-outline footer-reset" id="reset-demo" type="button">Clear mock actions</button></footer>
   </body>
 </html>
