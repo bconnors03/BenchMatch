@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7f4">
+    <meta name="description" content="Find your next hockey team, or the player your roster is missing. Bench Match connects local hockey players and teams.">
+    <title>Bench Match — Find your place in the game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Bench Match home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M8 28.5 15.6 9h6.2l-7.5 19.5H8Z" fill="currentColor"/><path d="M20.2 28.5 27.8 9H34l-7.5 19.5h-6.3Z" fill="currentColor"/><path d="M7 32h26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </span>
+        <span>bench match<span class="brand-period">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="#teams">Find a team</a>
+        <a href="#for-teams">For teams</a>
+      </nav>
+      <div class="header-actions">
+        <button class="button button-quiet" data-open-signup="player">Get started</button>
+        <button class="button button-dark header-cta" data-open-signup="player">Join the lineup <span aria-hidden="true">↗</span></button>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span> YOUR NEXT SHIFT STARTS HERE</div>
+          <h1>Good hockey<br>starts with <span>good<br>connections.</span></h1>
+          <p class="hero-description">The right team is out there. We make it easier for players and local hockey teams to find each other—and get back to the game.</p>
+          <div class="hero-actions">
+            <button class="button button-lime button-large" data-open-signup="player">I’m looking for a team <span aria-hidden="true">↗</span></button>
+            <a class="button button-outline button-large" href="#for-teams">I’m building a roster</a>
+          </div>
+          <div class="social-proof">
+            <div class="avatar-stack" aria-hidden="true"><span class="avatar avatar-one">J</span><span class="avatar avatar-two">M</span><span class="avatar avatar-three">A</span><span class="avatar avatar-four">+</span></div>
+            <p><strong>Made for hockey people.</strong><br>Real players. Local teams. Better fit.</p>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="ice-glow"></div>
+          <div class="photo-frame">
+            <svg class="rink-illustration" viewBox="0 0 420 560" role="img" aria-label="Illustration of two hockey players meeting on the ice">
+              <defs>
+                <linearGradient id="rink-sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9c9b5"/><stop offset="1" stop-color="#e4e6d6"/></linearGradient>
+                <linearGradient id="rink-ice" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#edf0e7"/><stop offset="1" stop-color="#bacbbd"/></linearGradient>
+              </defs>
+              <rect width="420" height="560" fill="url(#rink-sky)"/>
+              <path d="M0 278 420 238V560H0Z" fill="url(#rink-ice)"/>
+              <path d="M0 300 420 260" stroke="#f8f8ef" stroke-width="24" opacity=".8"/>
+              <path d="M0 320 420 280" stroke="#c66d5e" stroke-width="3" opacity=".76"/>
+              <path d="M65 327 360 299" stroke="#4b7180" stroke-width="2" opacity=".55"/>
+              <path d="M125 319c-10 57 29 94 82 89 40-4 60-35 58-73" fill="none" stroke="#79949a" stroke-width="2" opacity=".55"/>
+              <path d="M0 395 420 355" stroke="#fff" stroke-width="2" opacity=".42"/>
+              <ellipse cx="198" cy="514" rx="145" ry="15" fill="#758a7b" opacity=".22"/>
+              <g transform="translate(78 143)">
+                <path d="m75 181 34 88 47 81-15 9-61-69-41-80Z" fill="#e1e7db"/>
+                <path d="m130 201 37 77 48 48-12 12-65-36-54-74Z" fill="#d2ddce"/>
+                <path d="m46 175 97-9 48 41-21 77-86-8-50-47Z" fill="#34594d"/>
+                <path d="m48 184 90-8 12 22-95 10Z" fill="#d7f45b"/>
+                <path d="m75 178 13-38 53-11 21 17-11 42Z" fill="#253b33"/>
+                <path d="m94 139 5-27 37-6 7 28-29 17Z" fill="#d2a27e"/>
+                <path d="m80 135-3-31 31-23 32 10 5 38-20-20-25 3Z" fill="#243b32"/>
+                <path d="m76 199-44 37-30 4 2-10 24-11 25-42Z" fill="#d5ddcf"/>
+                <path d="m157 200 30-29 13 8-17 42-26 23Z" fill="#e3e8dc"/>
+                <path d="m188 175 25-19 9 5-23 27" fill="none" stroke="#34483c" stroke-width="7" stroke-linecap="round"/>
+                <path d="m215 158 34 6-2 5-35-2" fill="none" stroke="#34483c" stroke-width="5" stroke-linecap="round"/>
+                <path d="m46 270-23 89 14 7 48-84M131 276l42 65 15-3-23-76" fill="#243b32"/>
+                <path d="m23 353-16 7-2 9 31-3 4-9M173 338l11 12 18-3-1-8-14-6" fill="#202c27"/>
+              </g>
+              <g transform="translate(215 205) scale(.71)">
+                <path d="m75 181 34 88 47 81-15 9-61-69-41-80Z" fill="#dce4d9"/>
+                <path d="m130 201 37 77 48 48-12 12-65-36-54-74Z" fill="#cbd8ce"/>
+                <path d="m46 175 97-9 48 41-21 77-86-8-50-47Z" fill="#ac624e"/>
+                <path d="m48 184 90-8 12 22-95 10Z" fill="#f3ead4"/>
+                <path d="m75 178 13-38 53-11 21 17-11 42Z" fill="#253b33"/>
+                <path d="m94 139 5-27 37-6 7 28-29 17Z" fill="#bc896d"/>
+                <path d="m80 135-3-31 31-23 32 10 5 38-20-20-25 3Z" fill="#202f2b"/>
+                <path d="m76 199-44 37-30 4 2-10 24-11 25-42Z" fill="#d1dbd0"/>
+                <path d="m157 200 30-29 13 8-17 42-26 23Z" fill="#dce4d9"/>
+                <path d="m188 175 25-19 9 5-23 27" fill="none" stroke="#34483c" stroke-width="7" stroke-linecap="round"/>
+                <path d="m215 158 34 6-2 5-35-2" fill="none" stroke="#34483c" stroke-width="5" stroke-linecap="round"/>
+                <path d="m46 270-23 89 14 7 48-84M131 276l42 65 15-3-23-76" fill="#202f2b"/>
+                <path d="m23 353-16 7-2 9 31-3 4-9M173 338l11 12 18-3-1-8-14-6" fill="#202c27"/>
+              </g>
+              <ellipse cx="224" cy="463" rx="6" ry="2.5" fill="#28342e"/>
+            </svg>
+            <div class="photo-shade"></div>
+            <div class="photo-caption"><span class="caption-icon">✳</span><span>Find your people.<br><strong>Find your game.</strong></span></div>
+          </div>
+          <div class="floating-note match-note"><span class="note-icon note-lime">✓</span><span><strong>A better fit</strong><small>Starts with a connection</small></span></div>
+          <div class="floating-note location-note"><span class="pin-icon">⌖</span><span><small>PLAYING NEAR YOU</small><strong>Greater Toronto Area</strong></span></div>
+          <div class="hero-sticker" aria-hidden="true"><span>FIND</span><span>YOUR</span><strong>RINK</strong><span class="sticker-star">✳</span></div>
+          <div class="visual-index"><span>01</span> / 03 <i></i> THE LOCAL GAME, CONNECTED</div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Bench Match values"><div class="ticker-track"><span>LESS SCROLLING, MORE SKATING</span><b>✳</b><span>YOUR NEXT TEAM IS CLOSER THAN YOU THINK</span><b>✳</b><span>BUILT FOR THE LOVE OF THE GAME</span><b>✳</b><span>LESS SCROLLING, MORE SKATING</span><b>✳</b></div></section>
+
+      <section class="discovery section-wrap" id="teams">
+        <div class="section-heading">
+          <div><div class="eyebrow">THE RIGHT FIT IS OUT THERE</div><h2>Find a team that<br><span>feels like yours.</span></h2></div>
+          <p>From weeknight beer league to competitive club hockey, explore teams looking for players in your area.</p>
+        </div>
+        <form class="search-bar" id="team-search">
+          <label class="search-field"><span class="field-icon">⌖</span><span><small>WHERE DO YOU PLAY?</small><input type="text" id="location-search" placeholder="City or postal code"></span></label>
+          <span class="search-divider"></span>
+          <label class="search-field search-position"><span class="field-icon position-icon">◉</span><span><small>YOUR POSITION</small><select id="position-search"><option value="">Any position</option><option>Forward</option><option>Defense</option><option>Goalie</option></select></span></label>
+          <button class="button button-dark search-button" type="submit">Find your team <span aria-hidden="true">↗</span></button>
+        </form>
+        <div class="listing-topline"><div><span class="listing-count" id="listing-count">03</span> <span>TEAMS LOOKING FOR PLAYERS</span></div><button class="text-button" id="clear-search" type="button">View all teams <span aria-hidden="true">→</span></button></div>
+        <div class="team-grid" id="team-grid">
+          <article class="team-card" data-location="toronto ontario gta m4" data-positions="forward defense">
+            <div class="team-card-top"><span class="team-badge badge-blue">NW</span><span class="availability"><i></i> 3 roster spots</span><button class="save-button" aria-label="Save Northwood Wolves">♡</button></div>
+            <div class="team-details"><span class="team-type">RECREATIONAL · CO-ED</span><h3>Northwood Wolves</h3><p><span>⌖</span> North York, ON <span class="detail-dot">·</span> <span>⏱</span> Tue evenings</p></div>
+            <div class="team-tags"><span>Forward</span><span>Defense</span><span>All levels</span></div>
+            <button class="team-link" data-open-signup="player">Meet the team <span>↗</span></button>
+          </article>
+          <article class="team-card" data-location="mississauga ontario gta l5" data-positions="forward goalie">
+            <div class="team-card-top"><span class="team-badge badge-orange">IC</span><span class="availability"><i></i> 2 roster spots</span><button class="save-button" aria-label="Save Ice Cats">♡</button></div>
+            <div class="team-details"><span class="team-type">INTERMEDIATE · MEN’S</span><h3>Ice Cats HC</h3><p><span>⌖</span> Mississauga, ON <span class="detail-dot">·</span> <span>⏱</span> Thu evenings</p></div>
+            <div class="team-tags"><span>Forward</span><span>Goalie</span><span>Intermediate</span></div>
+            <button class="team-link" data-open-signup="player">Meet the team <span>↗</span></button>
+          </article>
+          <article class="team-card" data-location="etobicoke toronto ontario gta m9" data-positions="defense goalie">
+            <div class="team-card-top"><span class="team-badge badge-green">BH</span><span class="availability"><i></i> 4 roster spots</span><button class="save-button" aria-label="Save Breakaway Club">♡</button></div>
+            <div class="team-details"><span class="team-type">COMPETITIVE · WOMEN’S</span><h3>Breakaway Club</h3><p><span>⌖</span> Etobicoke, ON <span class="detail-dot">·</span> <span>⏱</span> Sun afternoons</p></div>
+            <div class="team-tags"><span>Defense</span><span>Goalie</span><span>Competitive</span></div>
+            <button class="team-link" data-open-signup="player">Meet the team <span>↗</span></button>
+          </article>
+          <div class="no-results" id="no-results" hidden>No teams match those filters yet. Try another location or browse all teams.</div>
+        </div>
+        <div class="directory-cta"><p>Not seeing your kind of hockey?</p><button class="button button-outline" data-open-signup="player">Create a player profile <span>↗</span></button></div>
+      </section>
+
+      <section class="how-section" id="how-it-works">
+        <div class="section-wrap how-inner">
+          <div class="how-intro"><div class="eyebrow eyebrow-light">A LITTLE LESS “DO YOU KNOW A GUY?”</div><h2>More playing.<br><span>Less looking.</span></h2><p>We bring the local hockey community together, so the next connection can happen before the next puck drop.</p><a href="#teams" class="underlined-link">Explore local teams <span>↗</span></a></div>
+          <div class="steps">
+            <article class="step"><span class="step-number">01</span><div class="step-icon">✳</div><h3>Tell us your game</h3><p>Share your position, experience, location, and what you’re looking for.</p></article>
+            <article class="step"><span class="step-number">02</span><div class="step-icon">⌖</div><h3>Find your local fit</h3><p>Discover teams nearby that match your level, schedule, and goals.</p></article>
+            <article class="step"><span class="step-number">03</span><div class="step-icon">↗</div><h3>Make the connection</h3><p>Let interested teams reach out and get the conversation started.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="team-callout section-wrap" id="for-teams">
+        <div class="callout-graphic"><span class="callout-ring ring-one"></span><span class="callout-ring ring-two"></span><span class="callout-cross">✳</span><span class="callout-text">GOOD<br>TEAMMATES<br>CHANGE<br>EVERYTHING.</span><span class="callout-puck"></span></div>
+        <div class="callout-copy"><div class="eyebrow">FOR CAPTAINS & COACHES</div><h2>Your next great<br>teammate could be<br><span>around the corner.</span></h2><p>Build your roster with local players who are actually looking to play. Post what you need, tell your team’s story, and find the right fit.</p><ul><li><span>✓</span> Share your team’s level, schedule, and open spots</li><li><span>✓</span> Connect with players looking in your area</li><li><span>✓</span> Spend less time recruiting, more time at the rink</li></ul><button class="button button-dark button-large" data-open-signup="team">List your team <span aria-hidden="true">↗</span></button></div>
+      </section>
+
+      <section class="closing-band"><div class="closing-inner"><div><span class="eyebrow eyebrow-light">THE NEXT GAME IS YOURS</span><h2>There’s a spot<br>with your name on it.</h2></div><button class="button button-lime button-large" data-open-signup="player">Let’s find it <span aria-hidden="true">↗</span></button><span class="closing-spark" aria-hidden="true">✳</span></div></section>
+    </main>
+
+    <footer class="site-footer"><a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">✳</span><span>bench match<span class="brand-period">.</span></span></a><p>Made for the love of the game.</p><span class="footer-note">© 2026 BENCH MATCH · PLAY LOCAL</span></footer>
+
+    <dialog class="signup-dialog" id="signup-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Close dialog">×</button>
+      <div class="dialog-kicker"><span class="brand-mark">✳</span> YOUR NEXT SHIFT STARTS HERE</div>
+      <h2 id="dialog-title">Let’s get you<br><span>in the game.</span></h2>
+      <p class="dialog-description">Create your free profile and make the right local connection.</p>
+      <div class="account-tabs" role="group" aria-label="Choose account type"><button class="account-tab active" type="button" data-account-type="player">I’m a player</button><button class="account-tab" type="button" data-account-type="team">I’m a team</button></div>
+      <form id="signup-form">
+        <div class="form-grid">
+          <label class="form-label">First name<input name="firstName" autocomplete="given-name" placeholder="Jordan" required></label>
+          <label class="form-label">Last name<input name="lastName" autocomplete="family-name" placeholder="Taylor" required></label>
+        </div>
+        <label class="form-label">Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+        <label class="form-label">Phone number <span class="optional">(for team contact)</span><input name="phone" type="tel" autocomplete="tel" placeholder="(555) 555-0123" required></label>
+        <label class="form-label">City or postal code<input name="location" autocomplete="postal-code" placeholder="Where do you play?" required></label>
+        <div class="player-fields">
+          <div class="form-grid">
+            <label class="form-label">Position<select name="position" required><option value="">Choose position</option><option>Forward</option><option>Defense</option><option>Goalie</option><option>Any position</option></select></label>
+            <label class="form-label">Experience<select name="experience" required><option value="">Choose level</option><option>Just getting started</option><option>Recreational</option><option>Intermediate</option><option>Competitive</option></select></label>
+          </div>
+        </div>
+        <div class="team-fields" hidden>
+          <label class="form-label">Team name<input name="teamName" placeholder="Your team name"></label>
+          <label class="form-label">Who are you looking for?<select name="lookingFor"><option value="">Choose a position</option><option>Forward</option><option>Defense</option><option>Goalie</option><option>Any position</option></select></label>
+        </div>
+        <label class="consent-row"><input type="checkbox" name="contactConsent" required><span>I agree that Bench Match can share my profile and contact details with teams or players I choose to connect with. <a href="#privacy-note">How we handle your info</a>.</span></label>
+        <button class="button button-lime form-submit" type="submit">Create my free profile <span>↗</span></button>
+        <p class="privacy-note" id="privacy-note">Your contact information is for hockey connections—not public display. Demo profiles are saved only in this browser.</p>
+        <div class="form-message" id="form-message" role="status" hidden></div>
+      </form>
+    </dialog>
+  </body>
+</html>
