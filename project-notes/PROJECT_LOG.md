@@ -46,6 +46,14 @@ No major difficulties in this session other than other than formatting wrritten 
 ## What a real version would need
 |Feature|Why a real version would need it|Diffuclties/possible approach|
 |-|-|-|
+|Accounts and access control|Players and teams would need to manage their profiles, ensure accuracy and control who accesses information|Could use a managed account service and set appropriate permissions|
+|Shared database|Users would need to see current players profiles and team openings across devices|Use a hosted database with access controls and information backups|
+|Messaging and notification|Teams and players would need to communicate about potential opportunities|Build messaging/notifications and add relevant controls for unwanted contact|
+|Payments|Teams paying subscriptions, BenchMatch would need billing, cancellations and payment records|Use payment service and account for its fees|
+|Privacy and security|Player information including age, location and contact details would need protection from misused or unauthorized access|Collect only relevant information to facilitate recruiment and monitor this area by consulting security/privacy experts|
+|Profile updates|Teams and players need accurate information regarding availability and interest|Ask users to update info regularly and the platform would hide or show user outdated/unconfirmed information and profile|
+|Moderation and support|Users would need help with inappropriate contact and other similar problems|Provide reporting tools, user policies and a resource to respond|
+|Hosting/recovery|The service would need the ability to recover from outages or data loss|Use managed hosting, continuosly monitor and have tested backups|
 ## Reflection
 
 Working on BenchMatch showed me how quickly and accessibly someone can learn the basics of tools such as Visual Code Studio and GitHUB and use AI to develop a website prototype. I became more comfortbale navigating these programs, navigating files, uploading them to a repository and publishing a site. ChatGPT was sued to quickly troubleshoot when i had issues navigating. 
